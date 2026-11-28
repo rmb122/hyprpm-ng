@@ -1,0 +1,7 @@
+[repositories.hy3]
+url = "https://github.com/outfoxxed/hy3"
+plugins = ["hy3"]
+
+[repositories.official]
+url = "https://github.com/hyprwm/hyprland-plugins"
+plugins = ["hyprbars"]
