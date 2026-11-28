@@ -88,7 +88,7 @@ Add this to your Hyprland Lua configuration. If you already have a
 
 ```lua
 hl.on("hyprland.start", function()
-    hl.exec_cmd("hyprpm-ng reload -n")
+    hl.exec_cmd("hyprpm-ng reload")
 end)
 ```
 
